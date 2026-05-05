@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "534959485815",
+    "project_id": "busy-bee-55520",
+    "storage_bucket": "busy-bee-55520.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:534959485815:android:7e8d64435dce5aac1ea772",
+        "android_client_info": {
+          "package_name": "com.xyrell.busybee.busy_bee"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "534959485815-edkn8uhr3o9no3jksq5f1j8pj378n2pt.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.xyrell.busybee.busy_bee",
+            "certificate_hash": "ae65e896398351c9cc8aa4bc2110ce5e7af50261"
+          }
+        },
+        {
+          "client_id": "534959485815-i9jqniugkbbuuldg2jsfaebj7cb8boh1.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDD3_4brd-lkKv8LbzaJGX3yzy3rEYm11k"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "534959485815-i9jqniugkbbuuldg2jsfaebj7cb8boh1.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

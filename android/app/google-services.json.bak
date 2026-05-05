@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "534959485815",
+    "project_id": "busy-bee-55520",
+    "storage_bucket": "busy-bee-55520.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:534959485815:android:7e8d64435dce5aac1ea772",
+        "android_client_info": {
+          "package_name": "com.xyrell.busybee.busy_bee"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDD3_4brd-lkKv8LbzaJGX3yzy3rEYm11k"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
